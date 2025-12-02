@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NoCollegeAcademy (NCA)</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <div class="navbar-left">
+          <button class="nav-hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="nav-card">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#courses" class="nav-link">Courses</a>
+            <a href="#contact" class="nav-link">Contact Us</a>
+            <a href="#about" class="nav-link">About Us</a>
+            <div class="nav-auth">
+              <button class="btn btn-signin active" id="btnSignIn">
+                Sign In
+              </button>
+              <button class="btn btn-logout" id="btnLogout">Logout</button>
+            </div>
+          </div>
+        </div>
+        <div class="navbar-right">
+          <!-- Replace this with your own logo image -->
+          <a href="#home" class="logo">
+            <span class="logo-mark">NCA</span>
+            <span class="logo-text">NoCollegeAcademy</span>
+          </a>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+          <a href="#home" class="mobile-nav-link">Home</a>
+          <a href="#courses" class="mobile-nav-link">Courses</a>
+          <a href="#contact" class="mobile-nav-link">Contact Us</a>
+          <a href="#about" class="mobile-nav-link">About Us</a>
+          <div class="mobile-auth">
+            <button class="btn btn-signin active" id="mobileBtnSignIn">
+              Sign In
+            </button>
+            <button class="btn btn-logout" id="mobileBtnLogout">Logout</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <div class="hero-inner">
+          <h1 class="hero-title">
+            Unlock Your Potential with
+            <span class="hero-highlight">NoCollegeAcademy</span>
+          </h1>
+          <p class="hero-subtitle">
+            Build real-world skills, learn from mentors, and track your growth
+            without traditional college.
+          </p>
+
+          <div class="hero-cards">
+            <article class="hero-card">
+              <div class="hero-card-content">
+                <h3>Unlock Your Potential</h3>
+                <p>
+                  Learn in-demand skills through project-based learning and
+                  community support.
+                </p>
+              </div>
+              <div class="hero-card-media">
+                <!-- Placeholder icon/logo; replace with your own -->
+                <div class="icon-circle">★</div>
+              </div>
+            </article>
+
+            <article class="hero-card">
+              <div class="hero-card-content">
+                <h3>Learn From Expert Mentors</h3>
+                <p>
+                  Get guidance from industry professionals on every step of your
+                  journey.
+                </p>
+              </div>
+              <div class="hero-card-media">
+                <!-- Placeholder mentor image block -->
+                <div class="mentor-placeholder">Mentor</div>
+              </div>
+            </article>
+
+            <article class="hero-card hero-card-wide">
+              <div class="hero-card-content">
+                <h3>Use Dashboard to Check Your Progress</h3>
+                <p>
+                  Visualize your learning streaks, completed modules, and goals
+                  with a simple dashboard.
+                </p>
+                <div class="progress-visual">
+                  <div class="progress-bar">
+                    <span class="progress-fill"></span>
+                  </div>
+                  <span class="progress-label">Your progress</span>
+                </div>
+              </div>
+              <div class="hero-card-media">
+                <div class="dashboard-placeholder"></div>
+              </div>
+            </article>
+          </div>
+
+          <button class="btn btn-primary hero-cta">Get Started</button>
+        </div>
+      </section>
+
+      <!-- Services / Courses Section -->
+      <section id="courses" class="section services">
+        <div class="container">
+          <header class="section-header">
+            <h2>Popular Career Tracks</h2>
+            <p>Pick a path and start learning the skills that matter.</p>
+          </header>
+          <div class="services-grid">
+            <article class="service-card course-card">
+              <div class="course-image">
+                <img src="https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg" 
+         alt="Programming code on screen — Full Stack Developer course" />
+              </div>
+              <div class="course-body">
+                <h3>Full Stack Developer</h3>
+                <p>
+                  Learn frontend and backend to build complete web applications
+                  from scratch.
+                </p>
+                <button class="btn btn-enroll">Enroll Now</button>
+              </div>
+            </article>
+
+            <article class="service-card course-card">
+              <div class="course-image">
+                <img src="https://cdn.pixabay.com/photo/2024/08/22/09/07/ai-generated-8988757_1280.jpg" />
+              </div>
+              <div class="course-body">
+                <h3>Cloud Computing</h3>
+                <p>
+                  Master the fundamentals of AWS, Azure, and cloud-native
+                  architectures.
+                </p>
+                <button class="btn btn-enroll">Enroll Now</button>
+              </div>
+            </article>
+
+            <article class="service-card course-card">
+              <div class="course-image">
+                <img src="https://cdn.pixabay.com/photo/2020/08/20/05/23/neon-5502633_1280.jpg" />
+              </div>
+              <div class="course-body">
+                <h3>Cyber Security</h3>
+                <p>
+                  Learn to secure systems, detect threats, and protect
+                  organizations.
+                </p>
+                <button class="btn btn-enroll">Enroll Now</button>
+              </div>
+            </article>
+
+            <article class="service-card course-card">
+              <div class="course-image">
+                <img src="https://cdn.pixabay.com/photo/2018/02/15/18/29/devops-3155973_1280.jpg" />
+              </div>
+              <div class="course-body">
+                <h3>DevOps Engineer</h3>
+                <p>
+                  Automate deployment pipelines and manage reliable, scalable
+                  systems.
+                </p>
+                <button class="btn btn-enroll">Enroll Now</button>
+              </div>
+            </article>
+
+            <article class="service-card course-card">
+              <div class="course-image">
+                <img src="https://cdn.pixabay.com/photo/2024/01/29/22/47/ai-generated-8540915_1280.jpg" />
+              </div>
+              <div class="course-body">
+                <h3>AI &amp; ML Engineer</h3>
+                <p>
+                  Build intelligent systems using machine learning and deep
+                  learning.
+                </p>
+                <button class="btn btn-enroll">Enroll Now</button>
+              </div>
+            </article>
+
+            <article class="service-card course-card">
+              <div class="course-body">
+                <div class="course-image">
+                    <img src="https://cdn.pixabay.com/photo/2025/01/18/19/42/ai-9343073_1280.png" />
+                </div>
+                <h3>Data Science</h3>
+                <p>
+                  Work with data, analytics, and visualization to drive
+                  decisions.
+                </p>
+                <button class="btn btn-enroll">Enroll Now</button>
+              </div>
+            </article>
+
+            <article class="service-card course-card">
+              <div class="course-image">
+                <img src="https://cdn.pixabay.com/photo/2020/01/26/21/57/computer-4796017_1280.jpg" />
+              </div>
+              <div class="course-body">
+                <h3>UI / UX Designer</h3>
+                <p>
+                  Design beautiful, usable digital experiences for web and
+                  mobile.
+                </p>
+                <button class="btn btn-enroll">Enroll Now</button>
+              </div>
+            </article>
+
+            <article class="service-card course-card">
+              <div class="course-image">
+                 <img src="https://cdn.pixabay.com/photo/2024/04/01/13/21/ai-generated-8668923_1280.jpg" />
+              </div>
+              <div class="course-body">
+                <h3>Machine Learning Engineer</h3>
+                <p>
+                  Ship ML models into production and monitor their performance.
+                </p>
+                <button class="btn btn-enroll">Enroll Now</button>
+              </div>
+            </article>
+
+            <article class="service-card course-card">
+              <div class="course-image">
+                <img src="https://cdn.pixabay.com/photo/2022/06/12/15/04/time-management-7258198_1280.jpg" />
+              </div>
+              <div class="course-body">
+                <h3>Product Management</h3>
+                <p>
+                  Learn how to define, build, and launch products users love.
+                </p>
+                <button class="btn btn-enroll">Enroll Now</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About / Mission Section -->
+      <section id="about" class="section about">
+        <div class="container">
+          <div class="mission-card">
+            <div class="mission-text">
+              <h2>Mission of NoCollege Academy</h2>
+              <p>
+                At Talk Academy, our mission is to empower learners across the
+                globe by providing high-quality, accessible, and interactive
+                education. We believe that learning should be engaging,
+                practical, and tailored to individual growth.
+              </p>
+              <p>
+                Through expert-led courses, personalized mentorship, and
+                hands-on projects, we aim to help students and professionals
+                alike master new skills, gain confidence, and achieve their
+                personal and professional goals.
+              </p>
+              <p>
+                Our commitment is to create a supportive and innovative learning
+                environment where knowledge meets opportunity, enabling every
+                learner to unlock their true potential and succeed in an
+                ever-evolving world.
+              </p>
+            </div>
+            <div class="mission-image">
+                <img src="https://cdn.pixabay.com/photo/2020/08/24/08/31/rocket-5513144_1280.png" />
+              <!-- Replace this placeholder with an actual image if you have one -->
+              <div class="mission-image-placeholder"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact / Lead Form Section -->
+      <section id="contact" class="section contact">
+        <div class="container contact-inner">
+          <header class="section-header">
+            <h2>Talk to Us</h2>
+            <p>Share your goals and we’ll help you plan your NCA journey.</p>
+          </header>
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Enter your full name"
+                  required
+                />
+                <small class="error-message"></small>
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+                <small class="error-message"></small>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="phone">Phone (optional)</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="+91 98765 43210"
+                />
+                <small class="error-message"></small>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="message">What do you want to learn?</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Tell us about your goals..."
+                required
+              ></textarea>
+              <small class="error-message"></small>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              Submit Inquiry
+            </button>
+            <p id="formSuccess" class="form-success" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2025 NoCollegeAcademy. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#courses">Courses</a>
+          <a href="#contact">Contact</a>
+          <a href="#about">About</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>
+
+
